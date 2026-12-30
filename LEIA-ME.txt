@@ -1,0 +1,16 @@
+FOOTBALL LIFE RPG — VERSÃO INSTALÁVEL (PWA)
+
+O pacote contém o jogo, ícone, manifesto e suporte básico para abrir como aplicativo e funcionar offline após a primeira visita.
+
+IMPORTANTE: o Android/Chrome não instala um HTML local como aplicativo PWA. Para aparecer a opção “Instalar app” ou “Adicionar à tela inicial”, os arquivos precisam estar publicados em um endereço HTTPS.
+
+PASSOS:
+1. Extraia todos os arquivos deste ZIP.
+2. Publique o CONTEÚDO desta pasta em um serviço de hospedagem estática HTTPS (por exemplo, GitHub Pages ou Netlify).
+3. Abra o endereço HTTPS publicado no Google Chrome do celular.
+4. Toque no menu ⋮ e escolha “Instalar app” ou “Adicionar à tela inicial”.
+5. Confirme. O ícone Football Life RPG aparecerá na tela inicial.
+
+Não renomeie nem separe os arquivos: index.html, manifest.json, sw.js e os três ícones precisam ficar juntos na mesma pasta.
+
+Os saves do jogo continuam sendo guardados no armazenamento local do navegador do aparelho. Limpar os dados do navegador pode apagar esses saves.
